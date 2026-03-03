@@ -1,0 +1,20 @@
+{
+  "name": "ngcoin-miniapp",
+  "version": "1.0.0",
+  "description": "NGCoin Telegram Mini App with tasks, VIP, leaderboard, and Monetag ads",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "axios": "^1.7.0",
+    "body-parser": "^1.20.2",
+    "crypto": "^1.0.1",
+    "express": "^4.18.2",
+    "express-rate-limit": "^6.8.0",
+    "pg": "^8.11.1"
+  }
+}
